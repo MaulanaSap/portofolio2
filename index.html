@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio | Test</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <h1>Maulana Saputra</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Home -->
+    <section id="home">
+      <img src="fotoSaya.jpg" alt="Foto Maulana" />
+      <div class="intro">
+        <h2>Halo, saya Maulana 👋</h2>
+        <p>
+          Saya seorang mahasiswa Teknik Informatika dari Universitas Komputer
+          Indonesia. Saya memiliki minat besar dalam dunia pemrograman,
+          khususnya JavaScript, Python, dan C. Selain itu, saya juga hobi
+          bermain game dan olahraga. Selamat datang di portofolio saya!
+        </p>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <h2>Tentang Saya</h2>
+      <p>
+        Saya sedang mendalami bidang pemrograman dan pengembangan aplikasi.
+        Portofolio ini saya buat sebagai wadah untuk menampilkan proyek-proyek
+        dan perjalanan saya dalam dunia teknologi.
+      </p>
+      <div class="social">
+        <a href="https://github.com/maulanasap" target="_blank"
+          ><i class="fab fa-github"></i
+        ></a>
+        <a
+          href="https://linkedin.com/in/maulana-saputra-a4b171292"
+          target="_blank"
+          ><i class="fab fa-linkedin"></i
+        ></a>
+        <a href="https://instagram.com/maula.sptr" target="_blank"
+          ><i class="fab fa-instagram"></i
+        ></a>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Hubungi Saya</h2>
+      <form id="contactForm">
+        <input type="text" id="text" name="name" placeholder="Nama" required />
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Email"
+          required
+        />
+        <textarea
+          name="message"
+          id="textarea"
+          rows="5"
+          placeholder="Pesan"
+          required
+        ></textarea>
+        <button type="submit" onclick="clear()">Kirim Pesan</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>© 2025 Maulana Saputra | All Rights Reserved</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
